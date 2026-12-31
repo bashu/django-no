@@ -46,7 +46,7 @@ dev = [
   "django-stubs[compatible-mypy]==6.1.4",
   "django-upgrade==1.33.0",
   "djangorestframework==3.18.3",
-  "djlint==1.54.19",
+  "djlint==1.54.21",
   "mypy==2.5.0",
   "pre-commit==4.7.0",
   "pytest==9.2.0",
